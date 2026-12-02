@@ -1,0 +1,15 @@
+.git/
+.gitignore
+.venv/
+venv/
+data/
+tests/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+models/confusion_matrix.png
+models/metrics.json
+README.md
+Makefile
+Dockerfile
+.dockerignore
