@@ -9,7 +9,7 @@ else
 	SYS_PYTHON := python3
 endif
 
-.PHONY: setup data train serve test
+.PHONY: setup data train serve test frontend
 
 setup:
 	$(SYS_PYTHON) -m venv $(VENV)
@@ -27,3 +27,7 @@ serve:
 
 test:
 	$(PYTHON) -m pytest -v
+
+frontend:
+	npm --prefix frontend install
+	npm --prefix frontend run dev

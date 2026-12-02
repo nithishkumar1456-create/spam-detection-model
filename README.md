@@ -27,6 +27,7 @@ An end-to-end machine learning project that classifies SMS messages as **spam** 
 │   └── app.py              # FastAPI REST service
 ├── tests/
 │   └── test_api.py         # Pytest endpoint & validation tests
+├── frontend/               # React + Vite web UI
 ├── Dockerfile
 ├── .dockerignore
 ├── Makefile
@@ -84,6 +85,17 @@ Start the FastAPI server with Uvicorn:
 ```
 
 Interactive API docs are available at `http://127.0.0.1:8000/docs`.
+
+## Frontend (React + Vite)
+
+With the FastAPI server running on port `8000`, install and start the React UI:
+
+```powershell
+npm --prefix frontend install
+npm --prefix frontend run dev
+```
+
+Open `http://127.0.0.1:5173` in your browser. To point to a different backend URL, set `VITE_API_URL` before starting Vite.
 
 ### Example `curl` Requests
 
